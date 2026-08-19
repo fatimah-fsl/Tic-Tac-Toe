@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #A6C48A;
+    text-align: center;
+}
+h1{
+   margin:2rem;
+   color: #678D58;
+}
+.container{
+    height: 70vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height:60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    font-size: 8vmin;
+    color: #DD9787;
+    background-color:#F6E7CB;
+}
+#reset-btn{
+    height: 7vmin;
+    width: 14vmin;
+    background-color:#F6E7CB;
+    color:#678D58;
+    border-radius: 1rem;
+    border: none;
+    font-weight: 600;
+    text-align: center;
+
+
+}
+#new-btn{
+    height: 7vmin;
+    width: 14vmin;
+    background-color:#F6E7CB;
+    color:#678D58;
+    border-radius: 1rem;
+    border: none;
+    margin-top: 2vmin;
+    font-weight: 600;
+    
+
+}
+#msg{
+    color:bisque;
+    font-size: 5vmin;
+    margin-top: 2vmin;
+}
+.hide{
+    display: none;
+}
+@media (max-width: 600px) {
+
+#reset-btn{
+    text-align: center;
+    height: 10vmin;
+    width: 30vmin;
+   
+
+}
+#new-btn{
+    text-align: center;
+    height: 10vmin;
+    width: 30vmin;
+   
+}
+
+   
+
+}
+    
